@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "59827626826",
+    "project_id": "formloginmediapembelajaran",
+    "storage_bucket": "formloginmediapembelajaran.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:59827626826:android:f5b6d1147e3e56a55f57b3",
+        "android_client_info": {
+          "package_name": "com.aplikasi.mediapembelajaranjarkom"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1ID3AbaQsmMgrm0bwNRlQzsqGB7sJpNg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:59827626826:android:884307eddb247bea5f57b3",
+        "android_client_info": {
+          "package_name": "com.example.project_mp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1ID3AbaQsmMgrm0bwNRlQzsqGB7sJpNg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,8 @@
+flutter_native_splash:
+  android: true
+  ios: true
+  web: true
+
+  background_image: "assets/background_image.png"
+  image: "assets/logo_smk.png"
+  branding: "assets/branding_image.png"
